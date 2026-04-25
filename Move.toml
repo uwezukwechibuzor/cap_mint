@@ -1,0 +1,8 @@
+[package]
+name = "cap_mint"
+edition = "2024.beta"
+
+[dependencies]
+
+[addresses]
+cap_mint = "0x0"
